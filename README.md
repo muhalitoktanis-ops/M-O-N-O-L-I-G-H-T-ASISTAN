@@ -23,6 +23,14 @@ MONOLITH; ekranı anlamaya, masaüstü iş akışlarında yardımcı olmaya ve g
 
 > **Geliştirme durumu:** Bu depo şu anda proje tanıtımını ve konsept görselini içeriyor. Kaynak kod henüz eklenmedi; bu nedenle aşağıdaki yetenekler ürün hedefidir, doğrulanmış veya çalışır özellik taahhüdü değildir.
 
+## İndirme
+
+Monolith Assistant yayın paketini indirmek için Dosya.co bağlantısını kullanın:
+
+- [**monolith_assistant.rar — 533 MB**](https://dosya.co/z54vvcx7q1in/monolith_assistant.rar.html)
+
+İndirmeden önce dosyanın güvenilir bir antivirüs yazılımı ile taranmasını öneririz.
+
 ## Tasarım hedefleri
 
 | Alan | Hedef |
